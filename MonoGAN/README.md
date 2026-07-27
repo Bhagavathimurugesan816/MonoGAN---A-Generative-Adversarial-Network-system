@@ -2,60 +2,61 @@
 
 <div align="center">
 
-![MonoGAN](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-success)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**A visually striking, modern web application for interacting with Generative Adversarial Networks (GANs)**
+A visually striking, modern web application for interacting with Generative Adversarial Networks (GANs)
 
-[Features](#-features) • [Tech Stack](#-tech-stack) • [Installation](#-installation) • [Usage](#-usage) • [Project Structure](#-project-structure)
+[Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation) • [Usage](#usage) • [Project Structure](#project-structure)
 
 </div>
 
 ---
 
-## 🎨 Overview
+## Overview
 
 MonoGAN is an interactive dashboard built with Python and Streamlit that showcases GAN concepts through a futuristic, dark-mode interface. It allows users to generate monochromatic AI-driven mock images, adjust generation parameters, and monitor simulated training metrics in real-time.
 
 ### Visual Aesthetic
 
-The UI strictly adheres to a premium, dark monochrome theme (black, charcoal, grey, white) complemented by:
+The user interface adheres to a premium, dark monochrome design (black, charcoal, grey, white) with the following characteristics:
+
 - **Glassmorphism Panels:** Translucent, frosted glass cards with soft drop-shadows
-- **Dynamic Interactions:** Hover zoom effects on generated images and smooth, glowing transitions on interactive buttons
-- **Minimalist AI Vibe:** Clean lines, sleek typography (Inter), and an immersive, futuristic ambiance
-- **Fully Custom Theming:** Vanilla CSS provides a standalone, premium web-app experience
+- **Dynamic Interactions:** Hover zoom effects on generated images and smooth transitions on interactive buttons
+- **Minimalist Design:** Clean lines, sleek typography (Inter), and an immersive interface
+- **Custom Theming:** Vanilla CSS provides a standalone, premium web-app experience
 
 ---
 
-## ✨ Key Features
+## Features
 
-- **🎲 Image Generation Dashboard**
-  - Control the latent vector noise dimensions (Z-dim)
+- **Image Generation Dashboard**
+  - Control latent vector noise dimensions (Z-dim)
   - Adjust the number of generated samples (1-9)
-  - View elegant grid display of mock-generated monochromatic images
+  - View grid display of mock-generated monochromatic images
   - Real-time preview of GAN output
 
-- **📊 Live Training Monitor**
+- **Live Training Monitor**
   - Track GAN training progression across epochs
   - Real-time progress bars and metric tracking
   - Monitor Discriminator and Generator loss values
   - Visual representation of training dynamics
 
-- **⚙️ Interactive System Controls**
-  - Start/Stop/Reset buttons for training simulation
+- **Interactive System Controls**
+  - Start, Stop, and Reset buttons for training simulation
   - Full control over generation parameters
-  - Responsive UI with instant feedback
+  - Responsive user interface with instant feedback
 
-- **🎯 Premium User Experience**
+- **Professional User Experience**
   - Custom CSS styling with glassmorphism effects
   - Smooth animations and transitions
-  - Professional dark-mode interface
+  - Dark-mode interface optimized for visual clarity
   - Fully responsive design
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Backend:** Python 3.8+, Streamlit
 - **Data & Visualization:** NumPy, Pillow (PIL)
@@ -64,9 +65,10 @@ The UI strictly adheres to a premium, dark monochrome theme (black, charcoal, gr
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
+
 - Python 3.8 or higher
 - pip (Python package manager)
 
@@ -96,7 +98,7 @@ The UI strictly adheres to a premium, dark monochrome theme (black, charcoal, gr
 
 ---
 
-## 🚀 Usage
+## Usage
 
 1. **Navigate to the project directory:**
    ```bash
@@ -120,7 +122,7 @@ The UI strictly adheres to a premium, dark monochrome theme (black, charcoal, gr
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 MonoGAN/
@@ -139,9 +141,10 @@ MonoGAN/
 
 ---
 
-## 🎯 How It Works
+## How It Works
 
 ### Mock Image Generation
+
 The application generates monochromatic abstract gradient images using:
 - Noise generation with controlled levels
 - Smooth gradient overlays using exponential functions
@@ -149,20 +152,22 @@ The application generates monochromatic abstract gradient images using:
 - Real-time rendering via PIL
 
 ### Training Simulation
+
 - Mock training loop simulation with epoch tracking
 - Configurable Generator and Discriminator loss metrics
 - Interactive progress visualization
-- Session state preservation for smooth UX
+- Session state preservation for smooth user experience
 
 ### UI Customization
+
 - Streamlit page configuration for optimal layout
-- CSS injection for premium dark-mode aesthetic
+- CSS injection for dark-mode aesthetic
 - Custom component styling with CSS variables
 - Responsive grid system for image display
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! To contribute to MonoGAN:
 
@@ -174,13 +179,13 @@ Contributions are welcome! To contribute to MonoGAN:
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Bhagavathimurugesan816**
 
@@ -189,13 +194,13 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-## 📧 Support
+## Support
 
 If you encounter any issues or have questions, please open an issue on the GitHub repository.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Built with [Streamlit](https://streamlit.io/)
 - Powered by [NumPy](https://numpy.org/) and [Pillow](https://python-pillow.org/)
@@ -205,6 +210,6 @@ If you encounter any issues or have questions, please open an issue on the GitHu
 
 <div align="center">
 
-**Made with ❤️ by Bhagavathimurugesan816**
+Made with care by Bhagavathimurugesan816
 
 </div>
