@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+/* Base Theme overrides for Streamlit */
+.stApp {
+    background-color: #0d0d0d !important;
+    background-image: radial-gradient(circle at 15% 50%, rgba(255,255,255,0.03), transparent 25%),
+                      radial-gradient(circle at 85% 30%, rgba(255,255,255,0.02), transparent 25%);
+    font-family: 'Inter', sans-serif !important;
+    color: #e5e5e5 !important;
+}
+
+/* Hide default streamlit headers and footers */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Custom Text styles */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    font-size: 3.5rem !important;
+    text-align: center;
+    background: linear-gradient(180deg, #ffffff, #888888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+p.subtitle {
+    text-align: center;
+    color: #a0a0a0;
+    font-weight: 300;
+    font-size: 1.1rem;
+    margin-top: 5px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+p {
+    color: #cccccc !important;
+}
+
+/* Glassmorphism Panels */
+div.css-1r6slb0, div.stForm, div[data-testid="stVerticalBlock"] > div > div[data-testid="stVerticalBlock"] {
+    background: rgba(25, 25, 25, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Customing stMetric (Live Loss) */
+div[data-testid="stMetricValue"] {
+    font-size: 2rem !important;
+    color: #ffffff !important;
+    font-weight: 800 !important;
+}
+div[data-testid="stMetricDelta"] {
+    color: #888888 !important; /* monochrome delta */
+}
+
+/* Glowing Buttons */
+div.stButton > button {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.0) !important;
+    width: 100%;
+}
+
+div.stButton > button:hover {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #ffffff !important;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3), 0 0 30px rgba(255, 255, 255, 0.1) !important;
+    transform: translateY(-2px);
+}
+
+/* Primary Button Override */
+div.stButton > button[kind="primary"] {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2) !important;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    background-color: #e0e0e0 !important;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.4) !important;
+    transform: translateY(-2px);
+}
+
+/* Sliders */
+.stSlider div[data-baseweb="slider"] > div > div > div {
+    background-color: #ffffff !important; 
+}
+.stSlider div[data-baseweb="slider"] > div > div {
+    background-color: #444444 !important;
+}
+
+/* Images */
+img {
+    border-radius: 12px !important;
+    transition: transform 0.4s ease, filter 0.4s ease, box-shadow 0.4s ease !important;
+    filter: grayscale(100%) contrast(1.2) !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5) !important;
+}
+
+img:hover {
+    transform: scale(1.05) !important;
+    filter: grayscale(0%) contrast(1.1) !important;
+    box-shadow: 0 10px 30px rgba(255,255,255,0.15) !important;
+}
+
+/* Progress bar */
+.stProgress > div > div > div > div {
+    background-color: #ffffff !important;
+}
+
+/* Expander for training details */
+.streamlit-expanderHeader {
+    background-color: transparent !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
